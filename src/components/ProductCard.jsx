@@ -56,6 +56,9 @@ const ProductCard = ({ product }) => {
           src={product.image}
           alt={product.title}
           className="product-card__image"
+          onError={(e) => {
+            e.target.src = "https://via.placeholder.com/400x400/f8f9fa/6c757d?text=Product+Image";
+          }}
         />
         {isOutOfStock && (
           <div className="product-card__out-of-stock">

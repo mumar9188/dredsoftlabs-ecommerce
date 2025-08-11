@@ -11,7 +11,7 @@ const ProductCardDemo = () => {
       title: "Premium Cotton T-Shirt",
       price: 29.99,
       oldPrice: 39.99,
-      image: "https://fakestoreapi.com/img/71-3HjGNDUL._AC_SY879._SX._UX._SY._UY_.jpg",
+      image: "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=400&fit=crop",
       rating: { rate: 4.5, count: 128 },
       stock: 25,
       category: "men's clothing"
@@ -21,7 +21,7 @@ const ProductCardDemo = () => {
       title: "Elegant Summer Dress",
       price: 59.99,
       oldPrice: null,
-      image: "https://fakestoreapi.com/img/51Y5NI-DHaL._AC_UX679_.jpg",
+      image: "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=400&h=400&fit=crop",
       rating: { rate: 4.2, count: 89 },
       stock: 0, // Out of stock
       category: "women's clothing"
@@ -31,7 +31,7 @@ const ProductCardDemo = () => {
       title: "Wireless Bluetooth Headphones",
       price: 89.99,
       oldPrice: 129.99,
-      image: "https://fakestoreapi.com/img/71YXzeOuslL._AC_UY879_.jpg",
+      image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=400&fit=crop",
       rating: { rate: 4.8, count: 256 },
       stock: 15,
       category: "electronics"
@@ -41,7 +41,7 @@ const ProductCardDemo = () => {
       title: "Sterling Silver Necklace",
       price: 149.99,
       oldPrice: null,
-      image: "https://fakestoreapi.com/img/71pWzhdJNwL._AC_UL640_QL65_ML3_.jpg",
+      image: "https://images.unsplash.com/photo-1602751584552-8ba73aad10e1?w=400&h=400&fit=crop",
       rating: { rate: 4.6, count: 67 },
       stock: 8,
       category: "jewelery"
@@ -51,7 +51,7 @@ const ProductCardDemo = () => {
       title: "Classic Denim Jacket",
       price: 79.99,
       oldPrice: 99.99,
-      image: "https://fakestoreapi.com/img/81fPKd-2AYL._AC_UX679_.jpg",
+      image: "https://images.unsplash.com/photo-1544022613-e87ca75a784a?w=400&h=400&fit=crop",
       rating: { rate: 4.3, count: 142 },
       stock: 32,
       category: "men's clothing"
@@ -61,7 +61,7 @@ const ProductCardDemo = () => {
       title: "Smart Fitness Watch",
       price: 199.99,
       oldPrice: 249.99,
-      image: "https://fakestoreapi.com/img/71li-ujtlUL._AC_UX679_.jpg",
+      image: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=400&fit=crop",
       rating: { rate: 4.7, count: 189 },
       stock: 12,
       category: "electronics"
